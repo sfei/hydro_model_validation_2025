@@ -1,0 +1,54 @@
+file_name; station_name; lat; lon 
+SFB1201-2012.nc; San Francisco Bay Entrance; 37.810600; -122.502000 
+SFB1202-2012.nc; Golden Gate Bridge; 37.829217; -122.462017 
+SFB1203-2012.nc; Golden Gate Bridge, 0.46 nm E of; 37.820067; -122.473000 
+SFB1204-2012.nc; Alcatraz Island, southwest of; 37.814250; -122.432000 
+SFB1205-2012.nc; Pier 35, north of; 37.814233; -122.407000 
+SFB1206-2012.nc; Pier 23; 37.805300; -122.397283 
+SFB1207-2012.nc; Bay Bridge Pier D; 37.800933; -122.373867 
+SFB1208-2012.nc; Bay Bridge B-C Span; 37.797483; -122.373867 
+SFB1209-2012.nc; YBI, W. of Midchannel; 37.810033; -122.383067 
+SFB1210-2012.nc; Treasure Island, 0.78 NM NW of; 37.837333; -122.387167 
+SFB1211-2012.nc; Alcatraz Island, 0.5 mile N of; 37.835133; -122.420133 
+SFB1212-2012.nc; Raccoon Strait; 37.871917; -122.441967 
+SFB1213-2012.nc; Oakland Inner Harbor Channel; 37.795000; -122.318300 
+SFB1214-2012.nc; Oakland Inner Harbor Reach; 37.792900; -122.285517 
+SFB1215-2012.nc; Brooklyn Basin; 37.785233; -122.260550 
+SFB1216-2012.nc; Alameda Estuary, SE End; 37.761467; -122.223917 
+SFB1217-2012.nc; Rincon Point; 37.790267; -122.373400 
+SFB1218-2012.nc; Emmeryville Marina; 37.843317; -122.325367 
+SFB1219-2012.nc; Richardson Bay; 37.856683; -122.469867 
+SFB1220-2012.nc; Pt Bonita, 0.95 nm SSE; 37.801100; -122.518400 
+SFB1221-2012.nc; SF Bar; 37.785283; -122.614000 
+SFB1222-2012.nc; SF Buoy; 37.750500; -122.699600 
+SFB1223-2012.nc; Pt. San Pedro, 8.8 SSE of; 37.644583; -122.695400 
+SFB1301-2013.nc; Dumbarton Bridge; 37.501750; -122.115983 
+SFB1302-2013.nc; Redwood Point, 1.7 nm E of; 37.530617; -122.160100 
+SFB1304-2013.nc; Redwood Creek; 37.525750; -122.199100 
+SFB1305-2013.nc; San Mateo Bridge; 37.587783; -122.250183 
+SFB1306-2013.nc; Anchorage 138; 37.625550; -122.296067 
+SFB1307-2013.nc; Mulford Gardens Channel Approach; 37.650083; -122.262817 
+SFB1308-2013.nc; Hunters Point, 1.6 nm SE of; 37.696033; -122.338150 
+SFB1309-2013.nc; Point Chauncey, 1.3 nm E of.; 37.890817; -122.418783 
+SFB1310-2013.nc; Point Chauncey, 1.25 miles N of.; 37.915300; -122.446067 
+SFB1311-2013.nc; Red Rock, 0.2 nm E of.; 37.930167; -122.424483 
+SFB1312-2013.nc; Point San Pablo, Midchannel; 37.968883; -122.439133 
+SFB1313-2013.nc; Petaluma River approach (Buoys 3 and 4); 38.043500; -122.426333 
+SFB1314-2013.nc; Pinole Point, 1.27 nmi. NNW of; 38.030833; -122.377150 
+SFB1315-2013.nc; Pinole Shoal; 38.047567; -122.334133 
+SFB1316-2013.nc; Davis Point, 1.0 nmi. NW of; 38.061900; -122.276683 
+SFB1317-2013.nc; Mare Island Strait, Pier 34, NE of; 38.077250; -122.245650 
+SFB1318-2013.nc; I-80 Carquinez Bridge; 38.062367; -122.227533 
+SFB1319-2013.nc; Carquinez Strait; 38.061383; -122.218233 
+SFB1320-2013.nc; Dillon Point; 38.058900; -122.193050 
+SFB1322-2013.nc; Grizzly Bay, entrance; 38.103183; -122.052483 
+SFB1323-2013.nc; Roe Island Channel; 38.065067; -122.034450 
+SFB1324-2013.nc; Middle Point Lt., 0.18 nmi. NNW of; 38.057517; -121.993033 
+SFB1325-2013.nc; Simmons Point 0.6 nm ESE of; 38.048117; -121.922500 
+SFB1326-2013.nc; New York Slough; 38.032500; -121.869083 
+SFB1327-2013.nc; Antioch Point; 38.023950; -121.822583 
+SFB1328-2013.nc; West Island, N of; 38.024850; -121.790050 
+SFB1329-2013.nc; Route 160 Bridge; 38.026967; -121.753067 
+SFB1330-2013.nc; Sacramento River Entrance, 0.7nm SW of Chain Island; 38.058467; -121.871200 
+SFB1331-2013.nc; Point Sacramento, 0.2 nm NE of; 38.064300; -121.833717 
+SFB1332-2013.nc; Sacramento River, Light 14; 38.077150; -121.763933 
