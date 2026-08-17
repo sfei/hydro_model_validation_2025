@@ -485,3 +485,44 @@ gdf_grid.plot(ax=ax10, column='bedelev', cmap=cmap, edgecolor='k', linewidth=0.1
 ax10.axis((565556.2196294932, 582528.19133571, 4148114.1666911887, 4159782.397239213))
 ax10.axis('off')
 fig10.savefig(os.path.join('maps','Map_Grid.png'),dpi=600)
+
+if 1: # whole bay with inset but no labels, for ruth / will
+
+    # whole bay
+    fig1, ax1 = plt.subplots(figsize=(6.5,5), constrained_layout=True)
+    cmap=cmocean.cm.deep_r
+    vmin = -30
+    vmax = 5
+    norm = mpl.colors.Normalize(vmin=vmin, vmax=vmax)
+    gdf_grid.plot(ax=ax1, column='bedelev', cmap=cmap, linewidth=ew0, edgecolor=ec, 
+        vmin=vmin, vmax=vmax)
+    ax1.axis(ax_wholebay)
+    ax1.axis('off')
+    ax1.plot([500000,510000],[4220000,4220000],'k',linewidth=4)
+    ax1.text(505000,4220000+2000,'10 km',fontsize=fs,ha='center',va='baseline')
+    for name in levee_dict_3.keys():
+        x, y, z = levee_dict_3[name]
+        ax1.plot(x, y, 'k', linewidth=0.5)
+    axins = ax1.inset_axes([0.65,0.6,0.3,0.02])
+    fig1.colorbar(mpl.cm.ScalarMappable(norm=norm, cmap=cmap),
+                 cax=axins,
+                 shrink=0.5, aspect=50, orientation='horizontal')
+    axins.set_xlabel('bed elevation\n(meters above NAVD88)',fontsize=fs)
+    axins.set_xticks([-30,-25,-20,-15,-10,-5,0,5])
+    axins.set_xticklabels(['-30','-25','-20','-15','-10','-5','0','5'],fontsize=fs)
+
+    axZ = (569484.14000373, 573535.7537627269, 4152250.1791397384, 4156748.662063331)
+    widthIN = 0.3
+    heightIN = widthIN * (axZ[3]-axZ[2])/(axZ[1]-axZ[0])
+    axIN = (0.85, 0.10, widthIN, heightIN)
+
+    axin1 = ax1.inset_axes(axIN)
+    gdf_grid.plot(ax=axin1, column='bedelev', cmap=cmap, linewidth=ew1, edgecolor='k', 
+        vmin=vmin, vmax=vmax)
+    axin1.axis(axZ)
+    axin1.axis('off')
+    axin1.plot([axZ[0], axZ[1], axZ[1], axZ[0], axZ[0]], [axZ[2], axZ[2], axZ[3], axZ[3], axZ[2]], 'k')
+    ax1.plot([axZ[0], axZ[1], axZ[1], axZ[0], axZ[0]], [axZ[2], axZ[2], axZ[3], axZ[3], axZ[2]], 'k', linewidth=0.5)
+
+    fig1.savefig(os.path.join('maps','Map_Grid_and_Bathymetry_Labels_BCs_4Ruth.png'),dpi=600)
+    fig1.savefig(os.path.join('maps','Map_Grid_and_Bathymetry_Labels_BCs_4Ruth_HIRES.png'),dpi=1200)
